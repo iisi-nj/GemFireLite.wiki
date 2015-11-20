@@ -5,9 +5,11 @@
 * Using Gemlite annotation : @Key
 * Single primary key
 * Composite primary key
-## Automatic serialization
+
+##  Automatic serialization
 * Using Gemlite annotation : @ AutoSerialize
-## The proposed implementation methods
+
+##  The proposed implementation methods
 * equals
 * hashcode
 * toString
